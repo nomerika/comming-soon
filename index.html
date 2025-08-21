@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ff2d20" />
+
+    <title>Nomerika — On arrive bientôt</title>
+
+    <link
+      rel="icon"
+      type="image/png"
+      href="/images/favicon-96x96.png"
+      sizes="96x96"
+    />
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+    <link rel="shortcut icon" href="/images/favicon.ico" />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/images/apple-touch-icon.png"
+    />
+    <meta name="apple-mobile-web-app-title" content=" Nomerika" />
+    <link rel="manifest" href="/images/site.webmanifest" />
+
+    <meta
+      name="description"
+      content="Nomerika.mg — Notre nouveau site arrive très bientôt. Pour toute information : contact@nomerika.mg"
+    />
+    <meta property="og:title" content="Nomerika — On arrive bientôt" />
+    <meta
+      property="og:description"
+      content="Notre nouveau site arrive très bientôt. Pour toute information : contact@nomerika.mg"
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Font Geist -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind v4 -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <style>
+      /* Force Geist comme font par défaut */
+      html {
+        font-family: "Geist", ui-sans-serif, system-ui, sans-serif;
+      }
+
+      /* Sélection de texte aux couleurs de la marque */
+      ::selection {
+        background: #ff2d20;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body class="relative antialiased bg-white text-[#3e4045] overflow-x-hidden">
+    <!-- Background esthétique multi-couches (z-index fallback inline) -->
+    <div
+      aria-hidden="true"
+      class="pointer-events-none fixed inset-0 -z-10 overflow-hidden"
+      style="z-index: -1"
+    >
+      <!-- Couche blanche -->
+      <div class="absolute inset-0 bg-white"></div>
+
+      <!-- Halos rouges doux -->
+      <div
+        class="absolute inset-0 opacity-60 bg-[radial-gradient(80rem_40rem_at_50%_-10%,rgba(255,45,32,0.14)_0%,transparent_60%)]"
+      ></div>
+      <div
+        class="absolute inset-0 opacity-50 bg-[radial-gradient(60rem_30rem_at_10%_-10%,rgba(255,45,32,0.10)_0%,transparent_55%)]"
+      ></div>
+      <div
+        class="absolute inset-0 opacity-50 bg-[radial-gradient(60rem_30rem_at_90%_-10%,rgba(255,45,32,0.10)_0%,transparent_55%)]"
+      ></div>
+
+      <!-- Grille subtile masquée vers les bords -->
+      <div
+        class="absolute inset-0 opacity-20 [background-image:linear-gradient(to_right,rgba(62,64,69,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(62,64,69,0.08)_1px,transparent_1px)] [background-size:40px_40px] [mask-image:radial-gradient(100%_100%_at_50%_30%,black,transparent_70%)]"
+      ></div>
+
+      <!-- Dégradé d’ancrage visuel en bas -->
+      <div
+        class="absolute inset-x-0 bottom-[-25%] h-[40%] bg-gradient-to-t from-[#ff2d20]/12 to-transparent"
+      ></div>
+    </div>
+
+    <div class="relative flex min-h-dvh flex-col">
+      <!-- Main -->
+      <main class="flex flex-1 items-center">
+        <section class="container mx-auto px-4 py-16 text-center sm:py-24">
+          <img
+            src="/images/logo.png"
+            alt="Nomerika.mg"
+            class="mx-auto h-40 w-auto"
+          />
+
+          <h1
+            class="mx-auto mt-4 max-w-3xl text-5xl font-extrabold tracking-tight sm:text-6xl"
+          >
+            On arrive bientôt
+          </h1>
+
+          <p class="mx-auto mt-6 max-w-xl text-balance text-lg leading-relaxed">
+            Notre site est en cours de construction. Pour toute
+            information, contactez-nous à
+            <a
+              href="mailto:contact@nomerika.mg"
+              class="font-semibold text-[#ff2d20] underline underline-offset-4 hover:no-underline focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#ff2d20]"
+            >
+              contact@nomerika.mg </a
+            >.
+          </p>
+
+          <div class="mt-10">
+            <a
+              href="mailto:contact@nomerika.mg"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-[#ff2d20] px-5 py-3 text-base font-semibold text-white shadow-sm transition hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-[#ff2d20]"
+            >
+              Nous écrire
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-send-icon lucide-send"
+              >
+                <path
+                  d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"
+                />
+                <path d="m21.854 2.147-10.94 10.939" />
+              </svg>
+            </a>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="mt-auto">
+        <div
+          class="container mx-auto px-4 py-6 text-center text-sm text-[#3e4045]/80"
+        >
+          © <span id="year"></span> Nomerika — Tous droits réservés.
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      // Année courante
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
